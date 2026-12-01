@@ -8,7 +8,7 @@
       "available_sizes": [
         "9b"
       ],
-      "context_length": 65536,
+      "context_length": 24576,
       "metadata_sources": {
         "context_length": "litellm"
       },
