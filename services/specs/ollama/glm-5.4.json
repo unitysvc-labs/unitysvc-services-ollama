@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "cloud_model": "glm-5.4",
+    "description": "Glm 5.4 model via Ollama",
+    "details": {
+      "context_length": 1048576,
+      "metadata_sources": {
+        "context_length": "openrouter"
+      },
+      "parameter_count": null
+    },
+    "display_name": "Glm 5.4",
+    "in_ollama_cloud": true,
+    "is_installed": false,
+    "offering_name": "glm-5.4",
+    "ops_testing_model": "glm-5.4",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}
