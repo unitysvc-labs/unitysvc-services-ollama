@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+    "details": {
+      "context_length": null,
+      "ollama_badges": [
+        "tools",
+        "thinking"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Flint 1.1",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "flint-1.1",
+    "ops_testing_model": "flint-1.1",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": [
+      "feature:func-call"
+    ]
+  }
+}
