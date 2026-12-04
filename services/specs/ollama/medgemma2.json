@@ -1,0 +1,33 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+    "details": {
+      "available_sizes": [
+        "e4b",
+        "26b"
+      ],
+      "context_length": null,
+      "ollama_badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "audio"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Medgemma2",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "medgemma2",
+    "ops_testing_model": "medgemma2",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": [
+      "feature:func-call"
+    ]
+  }
+}

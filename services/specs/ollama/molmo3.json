@@ -1,0 +1,31 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+    "details": {
+      "available_sizes": [
+        "4b",
+        "8b"
+      ],
+      "context_length": 200000,
+      "metadata_sources": {
+        "context_length": "litellm"
+      },
+      "ollama_badges": [
+        "vision"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Molmo3",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "molmo3",
+    "ops_testing_model": "molmo3",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}
