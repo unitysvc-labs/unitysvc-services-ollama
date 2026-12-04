@@ -4,12 +4,17 @@
       "chat"
     ],
     "cloud_model": "glm-5.4",
-    "description": "Glm 5.4 model via Ollama",
+    "description": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
     "details": {
       "context_length": 1048576,
       "metadata_sources": {
         "context_length": "openrouter"
       },
+      "ollama_badges": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
       "parameter_count": null
     },
     "display_name": "Glm 5.4",
@@ -20,6 +25,8 @@
     "provider_display_name": "Ollama",
     "service_type": "llm",
     "status": "ready",
-    "tags": []
+    "tags": [
+      "feature:func-call"
+    ]
   }
 }
