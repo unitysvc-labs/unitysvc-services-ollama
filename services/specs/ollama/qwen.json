@@ -15,7 +15,7 @@
         "72b",
         "110b"
       ],
-      "context_length": 1000000,
+      "context_length": 1048576,
       "metadata_sources": {
         "context_length": "openrouter"
       },
