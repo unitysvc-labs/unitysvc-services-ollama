@@ -9,9 +9,9 @@
         "8x7b",
         "8x22b"
       ],
-      "context_length": 65536,
+      "context_length": 32000,
       "metadata_sources": {
-        "context_length": "openrouter"
+        "context_length": "litellm"
       },
       "ollama_badges": [
         "tools"

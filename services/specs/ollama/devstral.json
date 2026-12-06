@@ -8,9 +8,9 @@
       "available_sizes": [
         "24b"
       ],
-      "context_length": 262144,
+      "context_length": 256000,
       "metadata_sources": {
-        "context_length": "openrouter"
+        "context_length": "litellm"
       },
       "ollama_badges": [
         "tools"
