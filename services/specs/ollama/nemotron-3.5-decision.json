@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "NVIDIA's open 8B decision model returns choices, yes/no probabilities, and scores for the questions you supply",
+    "details": {
+      "available_sizes": [
+        "8b"
+      ],
+      "context_length": null,
+      "ollama_badges": [
+        "decision"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Nemotron 3.5 Decision",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "nemotron-3.5-decision",
+    "ops_testing_model": "nemotron-3.5-decision",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}
