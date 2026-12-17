@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "A 2.2B decision model from Semantic Router Labs that answers multiple-choice, yes-or-no and rating questions about text and images.",
+    "details": {
+      "available_sizes": [
+        "2b"
+      ],
+      "context_length": null,
+      "ollama_badges": [
+        "vision",
+        "decision"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "D3.1 Nano",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "d3.1-nano",
+    "ops_testing_model": "d3.1-nano",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}

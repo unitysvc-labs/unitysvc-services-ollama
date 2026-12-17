@@ -6,9 +6,6 @@
     "description": "This experimental preview of the architecture that will underpin Qwen4.",
     "details": {
       "context_length": 262144,
-      "metadata_sources": {
-        "context_length": "openrouter"
-      },
       "ollama_badges": [
         "vision",
         "tools",
