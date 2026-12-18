@@ -1,0 +1,26 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "cloud_model": "clef-2:35b-a3b",
+    "description": "Cloudflare's multimodal decision model that turns text, JSON and images into choices, yes/no probabilities and scores.",
+    "details": {
+      "context_length": null,
+      "ollama_badges": [
+        "vision",
+        "decision"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Clef 2 35B A3B",
+    "in_ollama_cloud": true,
+    "is_installed": false,
+    "offering_name": "clef-2-35b-a3b",
+    "ops_testing_model": "clef-2:35b-a3b",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}
