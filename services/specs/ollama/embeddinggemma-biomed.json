@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "capabilities": [
+      "embed"
+    ],
+    "description": "Google DeepMind’s open embedding model for medical text and images, built on EmbeddingGemma 2 and designed to run on hardware you control.",
+    "details": {
+      "available_sizes": [
+        "740m"
+      ],
+      "ollama_badges": [
+        "vision",
+        "embedding",
+        "audio"
+      ]
+    },
+    "display_name": "Embeddinggemma Biomed",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "embeddinggemma-biomed",
+    "ops_testing_model": "embeddinggemma-biomed",
+    "provider_display_name": "Ollama",
+    "service_type": "embedding",
+    "status": "ready",
+    "tags": []
+  }
+}
