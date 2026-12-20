@@ -1,0 +1,30 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "Mistral's 95B open-weight model with 6.7B active parameters, a 1M-token context and text and image input.",
+    "details": {
+      "context_length": 1048576,
+      "metadata_sources": {
+        "context_length": "openrouter"
+      },
+      "ollama_badges": [
+        "tools",
+        "thinking"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Mistral 5 Nano",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "mistral-5-nano",
+    "ops_testing_model": "mistral-5-nano",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": [
+      "feature:func-call"
+    ]
+  }
+}
