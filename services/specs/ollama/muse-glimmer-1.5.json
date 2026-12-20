@@ -1,0 +1,34 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "description": "Meta's open model for coding and agents that runs on a single 24 GB GPU or a 32 GB Mac, with image input and a 1M-token context.",
+    "details": {
+      "available_sizes": [
+        "30b"
+      ],
+      "context_length": 1048576,
+      "metadata_sources": {
+        "context_length": "openrouter"
+      },
+      "ollama_badges": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "parameter_count": null
+    },
+    "display_name": "Muse Glimmer 1.5",
+    "in_ollama_cloud": false,
+    "is_installed": false,
+    "offering_name": "muse-glimmer-1.5",
+    "ops_testing_model": "muse-glimmer-1.5",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": [
+      "feature:func-call"
+    ]
+  }
+}
