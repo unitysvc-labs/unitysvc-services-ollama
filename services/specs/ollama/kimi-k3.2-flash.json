@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "capabilities": [
+      "chat"
+    ],
+    "cloud_model": "kimi-k3.2-flash",
+    "description": "Kimi K3.2 Flash model via Ollama",
+    "details": {
+      "context_length": 1048576,
+      "metadata_sources": {
+        "context_length": "openrouter"
+      },
+      "parameter_count": null
+    },
+    "display_name": "Kimi K3.2 Flash",
+    "in_ollama_cloud": true,
+    "is_installed": false,
+    "offering_name": "kimi-k3.2-flash",
+    "ops_testing_model": "kimi-k3.2-flash",
+    "provider_display_name": "Ollama",
+    "service_type": "llm",
+    "status": "ready",
+    "tags": []
+  }
+}
