@@ -4,12 +4,17 @@
       "chat"
     ],
     "cloud_model": "kimi-k3.2-flash",
-    "description": "Kimi K3.2 Flash model via Ollama",
+    "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
     "details": {
       "context_length": 1048576,
       "metadata_sources": {
         "context_length": "openrouter"
       },
+      "ollama_badges": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
       "parameter_count": null
     },
     "display_name": "Kimi K3.2 Flash",
@@ -20,6 +25,8 @@
     "provider_display_name": "Ollama",
     "service_type": "llm",
     "status": "ready",
-    "tags": []
+    "tags": [
+      "feature:func-call"
+    ]
   }
 }
