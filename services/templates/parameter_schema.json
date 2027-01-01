@@ -1,0 +1,82 @@
+{
+  "properties": {
+    "capabilities": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "cloud_model": {
+      "default": null,
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description": {
+      "default": "",
+      "type": "string"
+    },
+    "details": {
+      "default": {
+        "context_length": null,
+        "parameter_count": null
+      },
+      "type": "object"
+    },
+    "display_name": {
+      "default": "Example Model",
+      "type": "string"
+    },
+    "in_ollama_cloud": {
+      "default": false,
+      "type": "boolean"
+    },
+    "is_installed": {
+      "default": false,
+      "type": "boolean"
+    },
+    "offering_name": {
+      "default": "example-model",
+      "type": "string"
+    },
+    "ops_testing_model": {
+      "default": "example-model",
+      "type": "string"
+    },
+    "provider_display_name": {
+      "default": "Ollama",
+      "type": "string"
+    },
+    "service_name": {
+      "default": "ollama/example-model",
+      "type": "string"
+    },
+    "service_type": {
+      "default": "llm",
+      "enum": [
+        "embedding",
+        "llm"
+      ],
+      "type": "string"
+    },
+    "status": {
+      "default": "ready",
+      "enum": [
+        "deprecated",
+        "draft",
+        "ready"
+      ],
+      "type": "string"
+    },
+    "tags": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "type": "object"
+}

@@ -23,7 +23,7 @@
     channel has no llm_translator, so the claim would be false there. #}
 {%- set _teaser_dual = _teaser_base ~ ' Callable in both OpenAI and Anthropic API styles.' %}
 {%- set _teaser = _teaser_dual if (in_ollama_cloud and (_teaser_dual | length) < 195) else _teaser_base %}
-{%- set _ctx = ' with a ' ~ details.context_length ~ '-token context window' if details and details.context_length else '' %}
+{%- set _ctx = ' with a ' ~ details.context_length ~ '-token context window' if details and details.context_length | default(none) else '' %}
 {%- if in_ollama_cloud %}
 {%- set _detail = display_name ~ ' is served over an OpenAI-compatible API' ~ _ctx ~ '. Through the UnitySVC gateway you can run it on Ollama Cloud with your own Ollama API key (byok channel), or route to your own Ollama server (byoe channel). See the code examples for both API styles.' %}
 {%- set _interop = 'One endpoint, either dialect — send an OpenAI Chat Completions or an Anthropic Messages request and the gateway auto-detects the format, translates it for the upstream, and replies in the style you sent. Because every model on UnitySVC speaks both dialects, they are interchangeable behind a single client: swap providers without touching your code, and combine them with the gateway composition primitives — group (/g/), broadcast (/b/), chain (/c/) and failover (/f/).' %}
@@ -56,12 +56,12 @@
     audio) are attributes, not capabilities, and live in
     `details.ollama_badges`. The map here is the fallback for a param file
     written before the populator emitted the vocabulary value. -#}
-{%- set _cap = {"llm": "chat", "embedding": "embed"}.get(service_type, "chat") %}
+{%- set _cap = {"llm": "chat", "embedding": "embed"}[service_type] | default("chat") %}
   "capabilities": {{ capabilities | default([_cap], true) | tojson }},
 {%- if in_ollama_cloud %}
   {#- R8: the cloud byok channel carries the anthropic->openai translator,
       so advertise both request/response dialects. #}
-  "details": {{ dict(details or {}, input_formats=["openai", "anthropic"], output_formats=["openai_response", "anthropic_response"]) | tojson }},
+  "details": {{ (details or {}) | merge({"input_formats": ["openai", "anthropic"], "output_formats": ["openai_response", "anthropic_response"]}) | tojson }},
 {%- else %}
   "details": {{ details | tojson }},
 {%- endif %}
